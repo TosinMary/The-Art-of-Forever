@@ -7,13 +7,13 @@
 /* ---------- Config: edit these ---------- */
 const IMAGE_BASE = "./images"; // folder that holds your images
 const GALLERY_IMAGES = [
-  "/Pic 1.jpeg",
-  "/Pic 2.jpeg",
-  "/Pic 3.jpeg",
-  "/Pic 4.jpeg",
-  "/Pic 5.jpeg",
-  "/Pic 6.jpeg",
-  "/Pic 7.jpeg",
+  "/ART1.jpeg",
+  "/ART2.jpeg",
+  "/ART3.jpeg",
+  "/ART4.jpeg",
+  "/ART5.jpeg",
+  "/ART6.jpeg",
+  "/ART7.jpeg",
 ];
 
 // Optional: paste a Formspree (or similar) endpoint to receive RSVPs by email.
